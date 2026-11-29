@@ -116,6 +116,31 @@ const nextConfig: NextConfig = {
         destination: "/blog/meta-capi-deduplication-purchase-events",
         permanent: true,
       },
+      {
+        source: "/highest-spend-ad-vs-best-creative",
+        destination: "/blog/highest-spend-ad-vs-best-creative",
+        permanent: true,
+      },
+      {
+        source: "/retargeting-frequency-audience-saturation",
+        destination: "/blog/retargeting-frequency-audience-saturation",
+        permanent: true,
+      },
+      {
+        source: "/hypothesis-driven-marketing-swipe-file",
+        destination: "/blog/hypothesis-driven-marketing-swipe-file",
+        permanent: true,
+      },
+      {
+        source: "/conversion-lag-unfinished-cpa-data",
+        destination: "/blog/conversion-lag-unfinished-cpa-data",
+        permanent: true,
+      },
+      {
+        source: "/ads-generate-leads-but-no-confirmed-jobs",
+        destination: "/blog/ads-generate-leads-but-no-confirmed-jobs",
+        permanent: true,
+      },
     ];
   },
   async headers() {

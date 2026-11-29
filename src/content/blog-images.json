@@ -518,5 +518,80 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/capi-test-one-purchase-640.webp 640w, /assets/blog/capi-test-one-purchase.webp 1200w"
+  },
+  "/assets/blog/highest-spend-ad-creative-test.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/highest-spend-ad-creative-test-640.webp 640w, /assets/blog/highest-spend-ad-creative-test.webp 1200w"
+  },
+  "/assets/blog/creative-measurement-exposure.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/creative-measurement-exposure-640.webp 640w, /assets/blog/creative-measurement-exposure.webp 1200w"
+  },
+  "/assets/blog/creative-test-comparable-groups.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/creative-test-comparable-groups-640.webp 640w, /assets/blog/creative-test-comparable-groups.webp 1200w"
+  },
+  "/assets/blog/retargeting-frequency-saturation.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/retargeting-frequency-saturation-640.webp 640w, /assets/blog/retargeting-frequency-saturation.webp 1200w"
+  },
+  "/assets/blog/retargeting-cold-warm-pools.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/retargeting-cold-warm-pools-640.webp 640w, /assets/blog/retargeting-cold-warm-pools.webp 1200w"
+  },
+  "/assets/blog/retargeting-refresh-message.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/retargeting-refresh-message-640.webp 640w, /assets/blog/retargeting-refresh-message.webp 1200w"
+  },
+  "/assets/blog/marketing-swipe-file-hypotheses.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/marketing-swipe-file-hypotheses-640.webp 640w, /assets/blog/marketing-swipe-file-hypotheses.webp 1200w"
+  },
+  "/assets/blog/creative-research-buyer-problem.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/creative-research-buyer-problem-640.webp 640w, /assets/blog/creative-research-buyer-problem.webp 1200w"
+  },
+  "/assets/blog/swipe-file-test-results.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/swipe-file-test-results-640.webp 640w, /assets/blog/swipe-file-test-results.webp 1200w"
+  },
+  "/assets/blog/conversion-lag-unfinished-cpa.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/conversion-lag-unfinished-cpa-640.webp 640w, /assets/blog/conversion-lag-unfinished-cpa.webp 1200w"
+  },
+  "/assets/blog/conversion-lag-cohort-comparison.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/conversion-lag-cohort-comparison-640.webp 640w, /assets/blog/conversion-lag-cohort-comparison.webp 1200w"
+  },
+  "/assets/blog/conversion-lag-review-window.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/conversion-lag-review-window-640.webp 640w, /assets/blog/conversion-lag-review-window.webp 1200w"
+  },
+  "/assets/blog/offline-conversions-confirmed-jobs.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/offline-conversions-confirmed-jobs-640.webp 640w, /assets/blog/offline-conversions-confirmed-jobs.webp 1200w"
+  },
+  "/assets/blog/crm-qualified-lead-definition.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/crm-qualified-lead-definition-640.webp 640w, /assets/blog/crm-qualified-lead-definition.webp 1200w"
+  },
+  "/assets/blog/offline-booking-crm-feedback.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/offline-booking-crm-feedback-640.webp 640w, /assets/blog/offline-booking-crm-feedback.webp 1200w"
   }
 }
