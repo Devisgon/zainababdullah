@@ -141,6 +141,16 @@ const nextConfig: NextConfig = {
         destination: "/blog/ads-generate-leads-but-no-confirmed-jobs",
         permanent: true,
       },
+      {
+        source: "/why-one-roas-target-can-favor-wrong-products",
+        destination: "/blog/why-one-roas-target-can-favor-wrong-products",
+        permanent: true,
+      },
+      {
+        source: "/google-ads-spending-but-no-sales",
+        destination: "/blog/google-ads-spending-but-no-sales",
+        permanent: true,
+      },
     ];
   },
   async headers() {

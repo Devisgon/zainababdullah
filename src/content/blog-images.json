@@ -593,5 +593,80 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/offline-booking-crm-feedback-640.webp 640w, /assets/blog/offline-booking-crm-feedback.webp 1200w"
+  },
+  "/assets/blog/break-even-first-order-cpa.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/break-even-first-order-cpa-640.webp 640w, /assets/blog/break-even-first-order-cpa.webp 1200w"
+  },
+  "/assets/blog/first-order-variable-costs.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/first-order-variable-costs-640.webp 640w, /assets/blog/first-order-variable-costs.webp 1200w"
+  },
+  "/assets/blog/target-cpa-retained-contribution.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/target-cpa-retained-contribution-640.webp 640w, /assets/blog/target-cpa-retained-contribution.webp 1200w"
+  },
+  "/assets/blog/why-one-roas-target-favors-wrong-products.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/why-one-roas-target-favors-wrong-products-640.webp 640w, /assets/blog/why-one-roas-target-favors-wrong-products.webp 1200w"
+  },
+  "/assets/blog/product-level-roas-profit-margin-comparison.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/product-level-roas-profit-margin-comparison-640.webp 640w, /assets/blog/product-level-roas-profit-margin-comparison.webp 1200w"
+  },
+  "/assets/blog/margin-weighted-roas-optimization-strategy.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/margin-weighted-roas-optimization-strategy-640.webp 640w, /assets/blog/margin-weighted-roas-optimization-strategy.webp 1200w"
+  },
+  "/assets/blog/google-ads-spending-no-sales.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/google-ads-spending-no-sales-640.webp 640w, /assets/blog/google-ads-spending-no-sales.webp 1200w"
+  },
+  "/assets/blog/google-ads-conversion-tracking-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/google-ads-conversion-tracking-audit-640.webp 640w, /assets/blog/google-ads-conversion-tracking-audit.webp 1200w"
+  },
+  "/assets/blog/google-ads-search-intent-optimisation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/google-ads-search-intent-optimisation-640.webp 640w, /assets/blog/google-ads-search-intent-optimisation.webp 1200w"
+  },
+  "/assets/blog/paid-media-pause-keep-scale-decision-sheet.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/paid-media-pause-keep-scale-decision-sheet-640.webp 640w, /assets/blog/paid-media-pause-keep-scale-decision-sheet.webp 1200w"
+  },
+  "/assets/blog/advertising-cpa-conversion-lag-analysis.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/advertising-cpa-conversion-lag-analysis-640.webp 640w, /assets/blog/advertising-cpa-conversion-lag-analysis.webp 1200w"
+  },
+  "/assets/blog/data-driven-paid-media-optimization-strategy.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/data-driven-paid-media-optimization-strategy-640.webp 640w, /assets/blog/data-driven-paid-media-optimization-strategy.webp 1200w"
+  },
+  "/assets/blog/ad-landing-page-message-match.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/ad-landing-page-message-match-640.webp 640w, /assets/blog/ad-landing-page-message-match.webp 1200w"
+  },
+  "/assets/blog/ac-repair-ad-offer.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/ac-repair-ad-offer-640.webp 640w, /assets/blog/ac-repair-ad-offer.webp 1200w"
+  },
+  "/assets/blog/mobile-booking-message-match.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/mobile-booking-message-match-640.webp 640w, /assets/blog/mobile-booking-message-match.webp 1200w"
   }
 }
