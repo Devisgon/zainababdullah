@@ -668,5 +668,80 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/mobile-booking-message-match-640.webp 640w, /assets/blog/mobile-booking-message-match.webp 1200w"
+  },
+  "/assets/blog/lead-intent-mismatch-paid-ads.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/lead-intent-mismatch-paid-ads-640.webp 640w, /assets/blog/lead-intent-mismatch-paid-ads.webp 1200w"
+  },
+  "/assets/blog/estimate-consultation-expectations.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/estimate-consultation-expectations-640.webp 640w, /assets/blog/estimate-consultation-expectations.webp 1200w"
+  },
+  "/assets/blog/attended-appointments.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/attended-appointments-640.webp 640w, /assets/blog/attended-appointments.webp 1200w"
+  },
+  "/assets/blog/content-repurposing-platform-native-posts.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/content-repurposing-platform-native-posts-640.webp 640w, /assets/blog/content-repurposing-platform-native-posts.webp 1200w"
+  },
+  "/assets/blog/search-terms-carousel.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/search-terms-carousel-640.webp 640w, /assets/blog/search-terms-carousel.webp 1200w"
+  },
+  "/assets/blog/content-outcome-tracking.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/content-outcome-tracking-640.webp 640w, /assets/blog/content-outcome-tracking.webp 1200w"
+  },
+  "/assets/blog/meta-ads-budget-fragmentation.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/meta-ads-budget-fragmentation-640.webp 640w, /assets/blog/meta-ads-budget-fragmentation.webp 1200w"
+  },
+  "/assets/blog/weekly-conversions-per-ad-set.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/weekly-conversions-per-ad-set-640.webp 640w, /assets/blog/weekly-conversions-per-ad-set.webp 1200w"
+  },
+  "/assets/blog/consolidate-ad-sets.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/consolidate-ad-sets-640.webp 640w, /assets/blog/consolidate-ad-sets.webp 1200w"
+  },
+  "/assets/blog/retargeting-budget-audience-saturation.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/retargeting-budget-audience-saturation-640.webp 640w, /assets/blog/retargeting-budget-audience-saturation.webp 1200w"
+  },
+  "/assets/blog/retargeting-audience-recency.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/retargeting-audience-recency-640.webp 640w, /assets/blog/retargeting-audience-recency.webp 1200w"
+  },
+  "/assets/blog/retargeting-marginal-cpa.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/retargeting-marginal-cpa-640.webp 640w, /assets/blog/retargeting-marginal-cpa.webp 1200w"
+  },
+  "/assets/blog/lead-follow-up-first-24-hours.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/lead-follow-up-first-24-hours-640.webp 640w, /assets/blog/lead-follow-up-first-24-hours.webp 1200w"
+  },
+  "/assets/blog/assign-lead-owner.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/assign-lead-owner-640.webp 640w, /assets/blog/assign-lead-owner.webp 1200w"
+  },
+  "/assets/blog/lead-response-contact.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/lead-response-contact-640.webp 640w, /assets/blog/lead-response-contact.webp 1200w"
   }
 }
