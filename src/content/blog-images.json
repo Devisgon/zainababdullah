@@ -743,5 +743,80 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/lead-response-contact-640.webp 640w, /assets/blog/lead-response-contact.webp 1200w"
+  },
+  "/assets/blog/video-ad-attribution-incrementality.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/video-ad-attribution-incrementality-640.webp 640w, /assets/blog/video-ad-attribution-incrementality.webp 1200w"
+  },
+  "/assets/blog/video-view-through-purchase.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/video-view-through-purchase-640.webp 640w, /assets/blog/video-view-through-purchase.webp 1200w"
+  },
+  "/assets/blog/video-lift-holdout.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/video-lift-holdout-640.webp 640w, /assets/blog/video-lift-holdout.webp 1200w"
+  },
+  "/assets/blog/cross-channel-attribution-overlap.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/cross-channel-attribution-overlap-640.webp 640w, /assets/blog/cross-channel-attribution-overlap.webp 1200w"
+  },
+  "/assets/blog/order-id-reconciliation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/order-id-reconciliation-640.webp 640w, /assets/blog/order-id-reconciliation.webp 1200w"
+  },
+  "/assets/blog/cross-channel-incremental-sales.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/cross-channel-incremental-sales-640.webp 640w, /assets/blog/cross-channel-incremental-sales.webp 1200w"
+  },
+  "/assets/blog/landing-page-ab-test-small-budget.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/landing-page-ab-test-small-budget-640.webp 640w, /assets/blog/landing-page-ab-test-small-budget.webp 1200w"
+  },
+  "/assets/blog/short-form-split-test.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/short-form-split-test-640.webp 640w, /assets/blog/short-form-split-test.webp 1200w"
+  },
+  "/assets/blog/ab-test-sample-size.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/ab-test-sample-size-640.webp 640w, /assets/blog/ab-test-sample-size.webp 1200w"
+  },
+  "/assets/blog/ad-hooks-buyer-intent-paid-advertising.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/ad-hooks-buyer-intent-paid-advertising-640.webp 640w, /assets/blog/ad-hooks-buyer-intent-paid-advertising.webp 1200w"
+  },
+  "/assets/blog/qualified-visit-cost.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/qualified-visit-cost-640.webp 640w, /assets/blog/qualified-visit-cost.webp 1200w"
+  },
+  "/assets/blog/buyer-specific-chair-hook.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/buyer-specific-chair-hook-640.webp 640w, /assets/blog/buyer-specific-chair-hook.webp 1200w"
+  },
+  "/assets/blog/creative-fatigue-meta-ads-creative-refresh.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/creative-fatigue-meta-ads-creative-refresh-640.webp 640w, /assets/blog/creative-fatigue-meta-ads-creative-refresh.webp 1200w"
+  },
+  "/assets/blog/creative-concept-variants.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/creative-concept-variants-640.webp 640w, /assets/blog/creative-concept-variants.webp 1200w"
+  },
+  "/assets/blog/test-creative-motivations.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/test-creative-motivations-640.webp 640w, /assets/blog/test-creative-motivations.webp 1200w"
   }
 }
