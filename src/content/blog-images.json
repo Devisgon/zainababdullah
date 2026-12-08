@@ -818,5 +818,80 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/test-creative-motivations-640.webp 640w, /assets/blog/test-creative-motivations.webp 1200w"
+  },
+  "/assets/blog/content-approval-workflow-swimlane.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/content-approval-workflow-swimlane-640.webp 640w, /assets/blog/content-approval-workflow-swimlane.webp 1200w"
+  },
+  "/assets/blog/content-review-deadline.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/content-review-deadline-640.webp 640w, /assets/blog/content-review-deadline.webp 1200w"
+  },
+  "/assets/blog/approval-version-control.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/approval-version-control-640.webp 640w, /assets/blog/approval-version-control.webp 1200w"
+  },
+  "/assets/blog/lead-form-friction-lead-quality.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/lead-form-friction-lead-quality-640.webp 640w, /assets/blog/lead-form-friction-lead-quality.webp 1200w"
+  },
+  "/assets/blog/confirm-callback-number.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/confirm-callback-number-640.webp 640w, /assets/blog/confirm-callback-number.webp 1200w"
+  },
+  "/assets/blog/qualified-form-test.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/qualified-form-test-640.webp 640w, /assets/blog/qualified-form-test.webp 1200w"
+  },
+  "/assets/blog/leads-not-booking-appointments-crm-audit.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/leads-not-booking-appointments-crm-audit-640.webp 640w, /assets/blog/leads-not-booking-appointments-crm-audit.webp 1200w"
+  },
+  "/assets/blog/booking-availability.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/booking-availability-640.webp 640w, /assets/blog/booking-availability.webp 1200w"
+  },
+  "/assets/blog/appointment-confirmation.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/appointment-confirmation-640.webp 640w, /assets/blog/appointment-confirmation.webp 1200w"
+  },
+  "/assets/blog/sales-call-outcomes-ad-brief.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/sales-call-outcomes-ad-brief-640.webp 640w, /assets/blog/sales-call-outcomes-ad-brief.webp 1200w"
+  },
+  "/assets/blog/sales-objection-tags.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/sales-objection-tags-640.webp 640w, /assets/blog/sales-objection-tags.webp 1200w"
+  },
+  "/assets/blog/painting-estimate-ad.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/painting-estimate-ad-640.webp 640w, /assets/blog/painting-estimate-ad.webp 1200w"
+  },
+  "/assets/blog/google-ads-keywords-search-query-intent.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/google-ads-keywords-search-query-intent-640.webp 640w, /assets/blog/google-ads-keywords-search-query-intent.webp 1200w"
+  },
+  "/assets/blog/buyer-search-intent.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/buyer-search-intent-640.webp 640w, /assets/blog/buyer-search-intent.webp 1200w"
+  },
+  "/assets/blog/negative-keyword-review.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/negative-keyword-review-640.webp 640w, /assets/blog/negative-keyword-review.webp 1200w"
   }
 }
