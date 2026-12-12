@@ -968,5 +968,80 @@
     "width": 1200,
     "height": 630,
     "srcSet": "/assets/blog/consultation-content-640.webp 640w, /assets/blog/consultation-content.webp 1200w"
+  },
+  "/assets/blog/why-higher-cpm-may-be-acceptable.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/why-higher-cpm-may-be-acceptable-640.webp 640w, /assets/blog/why-higher-cpm-may-be-acceptable.webp 1200w"
+  },
+  "/assets/blog/cpm-booking-economics.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/cpm-booking-economics-640.webp 640w, /assets/blog/cpm-booking-economics.webp 1200w"
+  },
+  "/assets/blog/qualified-impressions.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/qualified-impressions-640.webp 640w, /assets/blog/qualified-impressions.webp 1200w"
+  },
+  "/assets/blog/cheap-clicks-meta-ad-placement-audit.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/cheap-clicks-meta-ad-placement-audit-640.webp 640w, /assets/blog/cheap-clicks-meta-ad-placement-audit.webp 1200w"
+  },
+  "/assets/blog/click-visit-gap.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/click-visit-gap-640.webp 640w, /assets/blog/click-visit-gap.webp 1200w"
+  },
+  "/assets/blog/placement-qualified-leads.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/placement-qualified-leads-640.webp 640w, /assets/blog/placement-qualified-leads.webp 1200w"
+  },
+  "/assets/blog/campaign-change-log-cpa-spike.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/campaign-change-log-cpa-spike-640.webp 640w, /assets/blog/campaign-change-log-cpa-spike.webp 1200w"
+  },
+  "/assets/blog/deployment-incident-timeline.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/deployment-incident-timeline-640.webp 640w, /assets/blog/deployment-incident-timeline.webp 1200w"
+  },
+  "/assets/blog/tracking-reconciliation.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/tracking-reconciliation-640.webp 640w, /assets/blog/tracking-reconciliation.webp 1200w"
+  },
+  "/assets/blog/high-video-retention-low-checkout-conversions.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/high-video-retention-low-checkout-conversions-640.webp 640w, /assets/blog/high-video-retention-low-checkout-conversions.webp 1200w"
+  },
+  "/assets/blog/early-product-reveal.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/early-product-reveal-640.webp 640w, /assets/blog/early-product-reveal.webp 1200w"
+  },
+  "/assets/blog/checkout-shipping-friction.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/checkout-shipping-friction-640.webp 640w, /assets/blog/checkout-shipping-friction.webp 1200w"
+  },
+  "/assets/blog/content-approval-workflow-launch-planning.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/content-approval-workflow-launch-planning-640.webp 640w, /assets/blog/content-approval-workflow-launch-planning.webp 1200w"
+  },
+  "/assets/blog/launch-asset-dependencies.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/launch-asset-dependencies-640.webp 640w, /assets/blog/launch-asset-dependencies.webp 1200w"
+  },
+  "/assets/blog/final-content-approval.webp": {
+    "width": 1200,
+    "height": 630,
+    "srcSet": "/assets/blog/final-content-approval-640.webp 640w, /assets/blog/final-content-approval.webp 1200w"
   }
 }
