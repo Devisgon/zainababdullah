@@ -1043,5 +1043,110 @@
     "width": 1200,
     "height": 630,
     "srcSet": "/assets/blog/final-content-approval-640.webp 640w, /assets/blog/final-content-approval.webp 1200w"
+  },
+  "/assets/blog/swimlane-diagram-process-handoffs.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/swimlane-diagram-process-handoffs-640.webp 640w, /assets/blog/swimlane-diagram-process-handoffs.webp 1200w"
+  },
+  "/assets/blog/handoff-acceptance-policy.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/handoff-acceptance-policy-640.webp 640w, /assets/blog/handoff-acceptance-policy.webp 1200w"
+  },
+  "/assets/blog/process-accountability-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/process-accountability-audit-640.webp 640w, /assets/blog/process-accountability-audit.webp 1200w"
+  },
+  "/assets/blog/as-is-process-mapping-enterprise.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/as-is-process-mapping-enterprise-640.webp 640w, /assets/blog/as-is-process-mapping-enterprise.webp 1200w"
+  },
+  "/assets/blog/process-variant-classification.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/process-variant-classification-640.webp 640w, /assets/blog/process-variant-classification.webp 1200w"
+  },
+  "/assets/blog/enterprise-process-discovery.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/enterprise-process-discovery-640.webp 640w, /assets/blog/enterprise-process-discovery.webp 1200w"
+  },
+  "/assets/blog/validated-as-is-process-mapping.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/validated-as-is-process-mapping-640.webp 640w, /assets/blog/validated-as-is-process-mapping.webp 1200w"
+  },
+  "/assets/blog/process-evidence-register.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/process-evidence-register-640.webp 640w, /assets/blog/process-evidence-register.webp 1200w"
+  },
+  "/assets/blog/process-validation-consultation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/process-validation-consultation-640.webp 640w, /assets/blog/process-validation-consultation.webp 1200w"
+  },
+  "/assets/blog/bpmn-collaboration-diagram-supplier-process.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-collaboration-diagram-supplier-process-640.webp 640w, /assets/blog/bpmn-collaboration-diagram-supplier-process.webp 1200w"
+  },
+  "/assets/blog/bpmn-supplier-message-exchange.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-supplier-message-exchange-640.webp 640w, /assets/blog/bpmn-supplier-message-exchange.webp 1200w"
+  },
+  "/assets/blog/bpmn-boundary-review.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-boundary-review-640.webp 640w, /assets/blog/bpmn-boundary-review.webp 1200w"
+  },
+  "/assets/blog/swimlane-diagram-shared-task-ownership.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/swimlane-diagram-shared-task-ownership-640.webp 640w, /assets/blog/swimlane-diagram-shared-task-ownership.webp 1200w"
+  },
+  "/assets/blog/shared-task-responsibility-patterns.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/shared-task-responsibility-patterns-640.webp 640w, /assets/blog/shared-task-responsibility-patterns.webp 1200w"
+  },
+  "/assets/blog/process-ownership-review.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/process-ownership-review-640.webp 640w, /assets/blog/process-ownership-review.webp 1200w"
+  },
+  "/assets/blog/bpmn-approval-workflow-gateways.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-approval-workflow-gateways-640.webp 640w, /assets/blog/bpmn-approval-workflow-gateways.webp 1200w"
+  },
+  "/assets/blog/bpmn-review-results.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-review-results-640.webp 640w, /assets/blog/bpmn-review-results.webp 1200w"
+  },
+  "/assets/blog/bpmn-workflow-consultation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/bpmn-workflow-consultation-640.webp 640w, /assets/blog/bpmn-workflow-consultation.webp 1200w"
+  },
+  "/assets/blog/invoice-system-data-flow-diagram.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-system-data-flow-diagram-640.webp 640w, /assets/blog/invoice-system-data-flow-diagram.webp 1200w"
+  },
+  "/assets/blog/invoice-accounting-sync-status.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-accounting-sync-status-640.webp 640w, /assets/blog/invoice-accounting-sync-status.webp 1200w"
+  },
+  "/assets/blog/invoice-integration-mapping.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-integration-mapping-640.webp 640w, /assets/blog/invoice-integration-mapping.webp 1200w"
   }
 }
