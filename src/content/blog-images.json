@@ -1148,5 +1148,110 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/invoice-integration-mapping-640.webp 640w, /assets/blog/invoice-integration-mapping.webp 1200w"
+  },
+  "/assets/blog/invoice-synchronisation-dfd-swimlane.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-synchronisation-dfd-swimlane-640.webp 640w, /assets/blog/invoice-synchronisation-dfd-swimlane.webp 1200w"
+  },
+  "/assets/blog/invoice-customer-field-mapping.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-customer-field-mapping-640.webp 640w, /assets/blog/invoice-customer-field-mapping.webp 1200w"
+  },
+  "/assets/blog/invoice-integration-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-integration-audit-640.webp 640w, /assets/blog/invoice-integration-audit.webp 1200w"
+  },
+  "/assets/blog/system-context-diagram-saas-integration.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/system-context-diagram-saas-integration-640.webp 640w, /assets/blog/system-context-diagram-saas-integration.webp 1200w"
+  },
+  "/assets/blog/system-boundary-project-scope.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/system-boundary-project-scope-640.webp 640w, /assets/blog/system-boundary-project-scope.webp 1200w"
+  },
+  "/assets/blog/integration-scope-review.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/integration-scope-review-640.webp 640w, /assets/blog/integration-scope-review.webp 1200w"
+  },
+  "/assets/blog/accounts-payable-process-mapping.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/accounts-payable-process-mapping-640.webp 640w, /assets/blog/accounts-payable-process-mapping.webp 1200w"
+  },
+  "/assets/blog/invoice-exception-ownership.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/invoice-exception-ownership-640.webp 640w, /assets/blog/invoice-exception-ownership.webp 1200w"
+  },
+  "/assets/blog/accounts-payable-workflow-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/accounts-payable-workflow-audit-640.webp 640w, /assets/blog/accounts-payable-workflow-audit.webp 1200w"
+  },
+  "/assets/blog/finance-process-mapping-invoice-complexity.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/finance-process-mapping-invoice-complexity-640.webp 640w, /assets/blog/finance-process-mapping-invoice-complexity.webp 1200w"
+  },
+  "/assets/blog/supplier-payment-eligibility.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/supplier-payment-eligibility-640.webp 640w, /assets/blog/supplier-payment-eligibility.webp 1200w"
+  },
+  "/assets/blog/finance-workflow-consultation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/finance-workflow-consultation-640.webp 640w, /assets/blog/finance-workflow-consultation.webp 1200w"
+  },
+  "/assets/blog/payment-system-swimlane-diagram.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-system-swimlane-diagram-640.webp 640w, /assets/blog/payment-system-swimlane-diagram.webp 1200w"
+  },
+  "/assets/blog/payment-timeout-unknown-status.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-timeout-unknown-status-640.webp 640w, /assets/blog/payment-timeout-unknown-status.webp 1200w"
+  },
+  "/assets/blog/payment-workflow-mapping.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-workflow-mapping-640.webp 640w, /assets/blog/payment-workflow-mapping.webp 1200w"
+  },
+  "/assets/blog/uml-use-case-diagram-feature-scope.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-use-case-diagram-feature-scope-640.webp 640w, /assets/blog/uml-use-case-diagram-feature-scope.webp 1200w"
+  },
+  "/assets/blog/booking-goals-interface-clicks.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/booking-goals-interface-clicks-640.webp 640w, /assets/blog/booking-goals-interface-clicks.webp 1200w"
+  },
+  "/assets/blog/uml-requirements-consultation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-requirements-consultation-640.webp 640w, /assets/blog/uml-requirements-consultation.webp 1200w"
+  },
+  "/assets/blog/uml-login-include-extend-precondition.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-login-include-extend-precondition-640.webp 640w, /assets/blog/uml-login-include-extend-precondition.webp 1200w"
+  },
+  "/assets/blog/authentication-state-login-behaviour.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/authentication-state-login-behaviour-640.webp 640w, /assets/blog/authentication-state-login-behaviour.webp 1200w"
+  },
+  "/assets/blog/uml-login-requirements-review.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-login-requirements-review-640.webp 640w, /assets/blog/uml-login-requirements-review.webp 1200w"
   }
 }
