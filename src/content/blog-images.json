@@ -1253,5 +1253,95 @@
     "width": 1200,
     "height": 800,
     "srcSet": "/assets/blog/uml-login-requirements-review-640.webp 640w, /assets/blog/uml-login-requirements-review.webp 1200w"
+  },
+  "/assets/blog/uml-use-case-acceptance-tests.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-use-case-acceptance-tests-640.webp 640w, /assets/blog/uml-use-case-acceptance-tests.webp 1200w"
+  },
+  "/assets/blog/booking-exception-acceptance-tests.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/booking-exception-acceptance-tests-640.webp 640w, /assets/blog/booking-exception-acceptance-tests.webp 1200w"
+  },
+  "/assets/blog/requirements-traceability-consultation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/requirements-traceability-consultation-640.webp 640w, /assets/blog/requirements-traceability-consultation.webp 1200w"
+  },
+  "/assets/blog/saas-subscription-provisioning.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/saas-subscription-provisioning-640.webp 640w, /assets/blog/saas-subscription-provisioning.webp 1200w"
+  },
+  "/assets/blog/durable-subscription-provisioning.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/durable-subscription-provisioning-640.webp 640w, /assets/blog/durable-subscription-provisioning.webp 1200w"
+  },
+  "/assets/blog/subscription-workflow-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/subscription-workflow-audit-640.webp 640w, /assets/blog/subscription-workflow-audit.webp 1200w"
+  },
+  "/assets/blog/payment-event-durability-uml-architecture.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-event-durability-uml-architecture-640.webp 640w, /assets/blog/payment-event-durability-uml-architecture.webp 1200w"
+  },
+  "/assets/blog/transactional-outbox-event-recovery.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/transactional-outbox-event-recovery-640.webp 640w, /assets/blog/transactional-outbox-event-recovery.webp 1200w"
+  },
+  "/assets/blog/payment-event-durability-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-event-durability-audit-640.webp 640w, /assets/blog/payment-event-durability-audit.webp 1200w"
+  },
+  "/assets/blog/uml-state-machine-ecommerce-payment-lifecycle.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/uml-state-machine-ecommerce-payment-lifecycle-640.webp 640w, /assets/blog/uml-state-machine-ecommerce-payment-lifecycle.webp 1200w"
+  },
+  "/assets/blog/payment-retry-reconciliation.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-retry-reconciliation-640.webp 640w, /assets/blog/payment-retry-reconciliation.webp 1200w"
+  },
+  "/assets/blog/payment-state-workflow-audit.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/payment-state-workflow-audit-640.webp 640w, /assets/blog/payment-state-workflow-audit.webp 1200w"
+  },
+  "/assets/blog/c4-architecture-diagrams-startup-founders.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/c4-architecture-diagrams-startup-founders-640.webp 640w, /assets/blog/c4-architecture-diagrams-startup-founders.webp 1200w"
+  },
+  "/assets/blog/c4-context-container-views.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/c4-context-container-views-640.webp 640w, /assets/blog/c4-context-container-views.webp 1200w"
+  },
+  "/assets/blog/c4-system-boundary-review.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/c4-system-boundary-review-640.webp 640w, /assets/blog/c4-system-boundary-review.webp 1200w"
+  },
+  "/assets/blog/software-architecture-developer-onboarding.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/software-architecture-developer-onboarding-640.webp 640w, /assets/blog/software-architecture-developer-onboarding.webp 1200w"
+  },
+  "/assets/blog/c4-container-vs-uml-sequence-diagram.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/c4-container-vs-uml-sequence-diagram-640.webp 640w, /assets/blog/c4-container-vs-uml-sequence-diagram.webp 1200w"
+  },
+  "/assets/blog/software-architecture-documentation-services.webp": {
+    "width": 1200,
+    "height": 800,
+    "srcSet": "/assets/blog/software-architecture-documentation-services-640.webp 640w, /assets/blog/software-architecture-documentation-services.webp 1200w"
   }
 }

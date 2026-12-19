@@ -23,7 +23,11 @@
     "Business Analysis & Solution Architecture",
     "Business Analysis & Process Optimisation",
     "Business Analysis & System Design",
-    "Business Analysis & UML"
+    "Business Analysis & UML",
+    "Business Analysis & Software Documentation",
+    "Business Analysis & System Architecture",
+    "Software Architecture & Business Analysis",
+    "Business Analysis & Software Architecture"
   ],
   "author": "Zainab Abdullah",
   "locale": "en-GB",
