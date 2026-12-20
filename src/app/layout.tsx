@@ -52,6 +52,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-1475874554282017" />
         <link
           rel="alternate"
           type="application/rss+xml"
